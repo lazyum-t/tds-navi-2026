@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#142d5e" />
+      <stop offset="65%" stop-color="#09152d" />
+      <stop offset="100%" stop-color="#050b18" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe799" />
+      <stop offset="50%" stop-color="#e8b84b" />
+      <stop offset="100%" stop-color="#b87e1e" />
+    </linearGradient>
+    <linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ff2ff" />
+      <stop offset="100%" stop-color="#1496d4" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="240" r="142" fill="none" stroke="url(#gold)" stroke-width="10" stroke-dasharray="14 10" opacity="0.6" />
+  <circle cx="256" cy="240" r="110" fill="none" stroke="url(#aqua)" stroke-width="8" opacity="0.85" />
+  <path d="M256 96 L284 226 L256 260 L228 226 Z" fill="url(#gold)" />
+  <path d="M256 384 L284 254 L256 220 L228 254 Z" fill="url(#aqua)" opacity="0.85" />
+  <circle cx="256" cy="240" r="22" fill="#071022" stroke="#ffe799" stroke-width="8" />
+  <text x="256" y="452" text-anchor="middle" fill="#f0c96e" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="4">TDS 12/11</text>
+</svg>
